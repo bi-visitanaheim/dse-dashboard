@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-18",
+  "generatedAt": "2026-12-17",
   "source": "Master.xlsx (SharePoint: BusinessIntelligence-Apps / DS&E / Destination Services and Events Dashboard KPIs)",
   "planningVisits": [
     {
@@ -208,6 +208,15 @@
       "partnersVisited": 21,
       "conventionGroupsServiced": 10,
       "inHouseGroupsServiced": 5
+    },
+    {
+      "date": "2026-12-31",
+      "year": 2026,
+      "planningVisits": 5,
+      "clientsServiced": 32,
+      "partnersVisited": 37,
+      "conventionGroupsServiced": 4,
+      "inHouseGroupsServiced": 1
     }
   ],
   "partnerReferrals": {
@@ -2862,6 +2871,138 @@
         "leadDeparture": "2027-05-07",
         "user": "DDouvalaki",
         "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3563,
+        "date": "2026-11-19",
+        "year": 2026,
+        "accountName": "APCO International, Inc.",
+        "functionName": "2027 APCO ANNUAL CONFERENCE & EXPO",
+        "leadArrival": "2027-07-25",
+        "leadDeparture": "2027-07-28",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3564,
+        "date": "2026-11-23",
+        "year": 2026,
+        "accountName": "National Collegiate Athletic Association",
+        "functionName": "2027 NCAA ANNUAL CONVENTION",
+        "leadArrival": "2027-01-14",
+        "leadDeparture": "2027-01-14",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3565,
+        "date": "2026-11-23",
+        "year": 2026,
+        "accountName": "Thermo Fisher Scientific",
+        "functionName": "2027 BPG-CA-CRG-FSD-PSG Global Commercial Meeting",
+        "leadArrival": "2027-02-22",
+        "leadDeparture": "2027-02-25",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3566,
+        "date": "2026-11-23",
+        "year": 2026,
+        "accountName": null,
+        "functionName": "FLC 2027",
+        "leadArrival": "2027-04-11",
+        "leadDeparture": "2027-04-13",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3567,
+        "date": "2026-11-24",
+        "year": 2026,
+        "accountName": null,
+        "functionName": "FLC 2027",
+        "leadArrival": "2027-04-11",
+        "leadDeparture": "2027-04-13",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3570,
+        "date": "2026-12-01",
+        "year": 2026,
+        "accountName": "APCO International, Inc.",
+        "functionName": "2027 APCO ANNUAL CONFERENCE & EXPO",
+        "leadArrival": "2027-07-25",
+        "leadDeparture": "2027-07-28",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3571,
+        "date": "2026-12-01",
+        "year": 2026,
+        "accountName": null,
+        "functionName": "FLC 2027",
+        "leadArrival": "2027-04-11",
+        "leadDeparture": "2027-04-13",
+        "user": "DDouvalaki",
+        "staff": "DDouvalaki",
+        "count": 1
+      },
+      {
+        "referralId": 3572,
+        "date": "2026-12-01",
+        "year": 2026,
+        "accountName": null,
+        "functionName": "2027 CIVSA Annual Meeting",
+        "leadArrival": "2027-05-31",
+        "leadDeparture": "2027-06-04",
+        "user": "CMartinez",
+        "staff": "CMartinez",
+        "count": 1
+      },
+      {
+        "referralId": 3573,
+        "date": "2026-12-03",
+        "year": 2026,
+        "accountName": "Simpleview",
+        "functionName": "Testing lead only",
+        "leadArrival": "2026-12-03",
+        "leadDeparture": "2026-12-05",
+        "user": "JPearl",
+        "staff": "JPearl",
+        "count": 1
+      },
+      {
+        "referralId": 3574,
+        "date": "2026-12-03",
+        "year": 2026,
+        "accountName": "eXp Realty",
+        "functionName": "2027 eXp Realty Team Retreat",
+        "leadArrival": "2027-01-27",
+        "leadDeparture": "2027-01-28",
+        "user": "JPearl",
+        "staff": "JPearl",
+        "count": 1
+      },
+      {
+        "referralId": 3580,
+        "date": "2026-12-17",
+        "year": 2026,
+        "accountName": "Conference Direct",
+        "functionName": "2028 Global Produce and Floral Show",
+        "leadArrival": "2028-10-19",
+        "leadDeparture": "2028-10-20",
+        "user": "MPollak",
+        "staff": "MPollak",
         "count": 1
       }
     ]
